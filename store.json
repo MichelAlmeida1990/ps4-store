@@ -1,47 +1,52 @@
 {
   "DATA": {
     "https://pkg-zone.com/download/ps4/PNES00001/latest": {
+      "title_id": "PNES00001",
       "region": "EUR",
-      "name": "PS4NES - TESTE SYNC",
+      "name": "PS4NES",
       "version": "1.00",
       "release": null,
-      "size": null,
+      "size": 41287680,
       "min_fw": null,
       "cover_url": null
     },
     "https://pkg-zone.com/download/ps4/CUSB00000/latest": {
+      "title_id": "CUSB00000",
       "region": "EUR",
       "name": "RetroArch",
       "version": "1.00",
       "release": null,
-      "size": null,
+      "size": 67895296,
       "min_fw": null,
       "cover_url": null
     },
     "https://pkg-zone.com/download/ps4/FLTZ00003/latest": {
+      "title_id": "FLTZ00003",
       "region": "EUR",
       "name": "Remote PKG Installer",
       "version": "1.00",
       "release": null,
-      "size": null,
+      "size": 4259840,
       "min_fw": null,
       "cover_url": null
     },
     "https://pkg-zone.com/download/ps4/LAPY20001/latest": {
+      "title_id": "LAPY20001",
       "region": "EUR",
       "name": "PS4-Xplorer",
       "version": "1.33",
       "release": null,
-      "size": null,
+      "size": 73531392,
       "min_fw": null,
       "cover_url": null
     },
     "https://github.com/ItsJokerZz/FPKGi/releases/latest/download/FPKGi_v1.10.0-release.pkg": {
+      "title_id": "FPKG13337",
       "region": "EUR",
       "name": "FPKGi",
       "version": "1.10",
       "release": null,
-      "size": null,
+      "size": 85458944,
       "min_fw": null,
       "cover_url": null
     }
